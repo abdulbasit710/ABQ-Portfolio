@@ -1,0 +1,41 @@
+.stage.stage {
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  background: radial-gradient(ellipse at 28% 0%, #ffffff68, transparent 70%), var(--project-color);
+  padding: 8%;
+  overflow: hidden;
+}
+
+.device {
+  width: min(100%, 1100px);
+  position: relative;
+  background: #222321;
+  padding: clamp(3px, .45vw, 8px);
+  border-radius: clamp(6px, 1vw, 16px);
+  box-shadow: 0 2px 2px #0004, 0 14px 24px -11px #1d190f62, 0 30px 50px -24px #1d190f65;
+}
+
+.device img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: clamp(3px, .6vw, 10px);
+}
+
+.mobile .device {
+  width: min(230px, 56%);
+  padding: 6px;
+  border-radius: 24px;
+}
+
+.mobile img { border-radius: 18px; }
+
+:global(.works-index) .stage { padding: 4px; }
+:global(.works-index) .device { border-radius: 2px; padding: 1px; }
+:global(.works-index) .device img { border-radius: 1px; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .device { transition: transform .5s cubic-bezier(.2,.75,.3,1); }
+  a:hover .device, a:focus-visible .device { transform: scale(1.035); }
+}

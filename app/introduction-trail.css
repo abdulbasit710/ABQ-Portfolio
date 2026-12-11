@@ -1,0 +1,25 @@
+﻿.intro-with-trail { position:relative; isolation:isolate; overflow:clip; }
+.intro-with-trail > .eyebrow,
+.intro-with-trail > .badge-row,
+.intro-with-trail > .intro-grid { position:relative; z-index:4; }
+.intro-with-trail > h2 { position:relative; z-index:2; pointer-events:none; }
+.intro-trail { position:absolute; inset:0; overflow:hidden; border-radius:12px; pointer-events:none; z-index:1; opacity:1; }
+.intro-trail-image { position:absolute; top:0; left:0; width:clamp(140px,13vw,220px); height:clamp(180px,17vw,280px); object-fit:cover; object-position:top; border-radius:10px; box-shadow:0 14px 30px #291c1630; opacity:0; will-change:transform,opacity; }
+.intro-shadow-pattern { position:absolute; z-index:-1; right:-15px; top:25px; width:48%; height:65%; opacity:.36; filter:blur(4px); transform:rotate(-17deg) skewY(-9deg); background:repeating-conic-gradient(from 15deg,#c7ad85 0 25%,transparent 0 50%) 0 / 70px 90px; mask-image:radial-gradient(ellipse,#000 10%,transparent 70%); pointer-events:none; }
+@media(max-width:800px) { .intro-shadow-pattern{width:70%;opacity:.12} }
+@media(hover:none),(pointer:coarse),(prefers-reduced-motion:reduce) { .intro-trail{display:none} }
+.intro-with-trail > h2 { color:#918d86; mix-blend-mode:normal; }
+
+
+
+
+.intro-with-trail > h2.intro-crystal-active {
+  color:transparent;
+  background:radial-gradient(ellipse 230px 185px at var(--shine-x,50%) var(--shine-y,50%),
+    #fff 0%, #f3fdff 20%, #d0f2ff 38%, #dcd9eb 55%, #a8a4a0 78%, #918d86 100%);
+  background-clip:text;
+  -webkit-background-clip:text;
+  filter:drop-shadow(0 1px 1px #ffffff25);
+}
+.intro-with-trail > h2.intro-crystal-active em { color:transparent; }
+

@@ -1,0 +1,58 @@
+﻿.abq-footer { background:#0e0e0e; color:#fff; padding:44px 3.3vw 20px; border-radius:22px 22px 0 0; overflow:hidden; }
+.abq-footer-top { display:grid; grid-template-columns:minmax(0,3.6fr) 0.8fr 0.8fr 0.8fr; gap:4.5vw; padding-bottom:40px; }
+.abq-footer .abq-footer-label { font:500 11px/1.5 'ABQ Martian Mono',monospace; color:#838383; margin:0 0 21px; }
+.abq-footer-email { display:flex; align-items:center; gap:18px; font-size:clamp(22px,2.9vw,65px); font-weight:600; letter-spacing:-.075em; line-height:1.1; width:100%; }
+.abq-footer-email > span:first-child { min-width:0; overflow-wrap:anywhere; }
+.abq-footer-arrow { width:46px; height:46px; flex-shrink:0; border-radius:50%; background:#ff4d1f; display:grid; place-items:center; transition:transform .25s; }
+.abq-footer-email:hover .abq-footer-arrow { transform:rotate(-35deg); }
+.abq-footer-status { display:flex; align-items:center; flex-wrap:wrap; gap:14px 28px; margin-top:34px; font-size:12px; font-weight:600; }
+.abq-footer-status > span:last-child { color:#929292; }
+.abq-footer-status i { display:inline-block; width:6px; height:6px; border-radius:50%; background:#22c86a; margin-right:7px; vertical-align:middle; }
+.abq-footer-nav { display:flex; flex-direction:column; align-items:flex-start; gap:12px; font-size:14px; font-weight:600; }
+.abq-footer-nav .abq-footer-label { margin-bottom:4px; }
+.abq-footer-nav a { transition:color .2s; }
+.abq-footer-nav a:hover { color:#ff6a40; }
+.abq-footer-wordmark { border-top:1px solid #292929; padding:30px 0 25px; text-align:center; }
+
+.abq-footer-bottom { border-top:1px solid #292929; padding-top:22px; display:flex; justify-content:space-between; align-items:center; gap:24px; color:#929292; font-size:11px; font-weight:500; }
+.abq-footer-bottom > div { display:flex; align-items:center; gap:22px; flex-shrink:0; }
+.abq-footer-bottom button { display:flex; align-items:center; gap:4px; background:none; border:0; color:inherit; font:inherit; padding:0; }
+.abq-footer-bottom a:hover,.abq-footer-bottom button:hover { color:#fff; }
+@media(max-width:1100px) {
+ .abq-footer-top { grid-template-columns:2.7fr .8fr 1fr .8fr; gap:3vw; }
+ .abq-footer-email { font-size:2.7vw; gap:10px; }
+ .abq-footer-arrow { width:32px; height:32px; }
+ .abq-footer-status { font-size:10px; gap:12px; }
+ .abq-footer-nav { font-size:12px; }
+}
+@media(max-width:800px) {
+ .abq-footer { padding:36px 22px 22px; }
+ .abq-footer-top { grid-template-columns:1fr 1fr 1fr; gap:35px 20px; padding-bottom:40px; }
+ .abq-footer-contact { grid-column:1/-1; }
+ .abq-footer-email { font-size:clamp(20px,4.5vw,36px); letter-spacing:-.065em; }
+ .abq-footer-status { font-size:11px; margin-top:25px; }
+ .abq-footer-nav { font-size:12px; }
+ .abq-footer-bottom { align-items:flex-start; flex-direction:column; font-size:10px; gap:20px; }
+ .abq-footer-wordmark { padding:28px 0; }
+
+}
+@media(prefers-reduced-motion:reduce) { .abq-footer-arrow,.abq-footer-nav a { transition:none; } }
+
+@font-face {
+ font-family:'ABQ Footer Inter';
+ src:url('/fonts/inter-variable.ttf') format('truetype');
+ font-weight:100 900;
+ font-display:swap;
+}
+.abq-footer-inner { position:relative; will-change:transform; }
+.abq-footer-wordmark { display:flex; text-align:center; font-family:'ABQ Footer Inter',Arial,sans-serif; font-size:var(--footer-name-size,clamp(100px,24vw,340px)); line-height:1.08; letter-spacing:0; font-weight:400; }
+.abq-footer-letter { --letter-weight:400; display:block; flex-shrink:0; overflow:visible; clip-path:inset(-12% -20% -12% -20%); font-variation-settings:'wght' var(--letter-weight),'opsz' 14; }
+.abq-footer-letter > span { display:block; width:100%; font:inherit; font-variation-settings:inherit; letter-spacing:0; margin:0; line-height:inherit; }
+@media(prefers-reduced-motion:reduce) { .abq-footer-inner { will-change:auto; } }
+
+
+.abq-footer-wordmark { overflow:hidden; justify-content:center; padding:22px 0; }
+
+
+@media(min-width:801px) { .abq-footer { padding-top:84px; } }
+
