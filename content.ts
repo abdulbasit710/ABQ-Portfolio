@@ -97,7 +97,6 @@ export const faqs=[
 ['How long does a project take?','Timelines depend on the scope and content. I can provide an estimate after learning about the project.'],
 ['How do we get started?','Use the project enquiry form or email me with a short description of your idea.']
 ];
-<<<<<<< HEAD
 
 export const technologyCategories = ['All', 'Websites', 'E-commerce', 'Custom apps', 'Design & motion'];
 export const technologies = [
@@ -111,18 +110,3 @@ export const technologies = [
   { name: 'Photoshop', description: 'Image editing and visual assets prepared for a consistent digital presentation.', categories: ['Websites', 'E-commerce', 'Design & motion'], practice: 'Visual design' },
   { name: 'SQL & Firebase', description: 'Structured data and connected application features, from storage to authentication.', categories: ['Custom apps'], practice: 'Database integration' },
 ];
-=======
-
-export const technologyCategories = ['All', 'Websites', 'E-commerce', 'Custom apps', 'Design & motion'];
-export const technologies = [
-  { name: 'React', platform: 'React', description: 'Responsive websites and interactive interfaces built around your content and business.', categories: ['Websites', 'E-commerce', 'Custom apps'], practice: 'Frontend development' },
-  { name: 'WordPress', platform: 'WordPress', description: 'Business and author websites with a familiar editor for everyday updates.', categories: ['Websites', 'E-commerce'], practice: 'Website development' },
-  { name: 'Elementor & Envato', description: 'Visual page building and carefully adapted templates for a polished WordPress site.', categories: ['Websites', 'E-commerce'], practice: 'Visual website building' },
-  { name: 'Node.js', description: 'Server-side logic and APIs for custom web applications and connected experiences.', categories: ['Custom apps'], practice: 'Backend development' },
-  { name: 'PHP & Django', description: 'Backend functionality and data-driven features for websites and web applications.', categories: ['Websites', 'Custom apps'], practice: 'Backend development' },
-  { name: 'GSAP', description: 'Scroll animations, image trails and responsive motion that bring an interface to life.', categories: ['Websites', 'Design & motion'], practice: 'Animation & interaction' },
-  { name: 'Figma', description: 'Wireframes, interface layouts and prototypes to shape the experience before development.', categories: ['Websites', 'E-commerce', 'Custom apps', 'Design & motion'], practice: 'UI design & prototyping' },
-  { name: 'Photoshop', description: 'Image editing and visual assets prepared for a consistent digital presentation.', categories: ['Websites', 'E-commerce', 'Design & motion'], practice: 'Visual design' },
-  { name: 'SQL & Firebase', description: 'Structured data and connected application features, from storage to authentication.', categories: ['Custom apps'], practice: 'Database integration' },
-];
->>>>>>> 86b2e8a0763ad6aa6269394b55289e284406664c
