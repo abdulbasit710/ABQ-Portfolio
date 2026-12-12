@@ -14,7 +14,7 @@ export default function RoundCursor() {
       document.documentElement.classList.remove('round-cursor-active');
     };
     const move = (event: PointerEvent) => {
-      if (!finePointer.matches || event.pointerType === 'touch') {
+      if (!finePointer.matches || event.pointerType === 'touch' || document.documentElement.hasAttribute('data-portfolio-locked')) {
         hide();
         return;
       }
